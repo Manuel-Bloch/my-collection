@@ -1,0 +1,3 @@
+Für die neue Vergleichsseite wird die Auswahl der Spiele zentral in der übergeordneten ComparisonPage verwaltet. Die untergeordneten Komponenten erhalten die benötigten Daten über Props und melden Benutzerinteraktionen über Callback-Funktionen zurück. Dadurch wird der Vergleich unmittelbar aktualisiert, sobald ein Spiel ausgewählt oder entfernt wird.
+
+Die Auswahl wird auf maximal drei Spiele begrenzt. Bei Erreichen dieses Limits werden weitere Auswahlmöglichkeiten deaktiviert und ein entsprechender Hinweis angezeigt. Ohne ausgewählte Spiele erscheint ein Empty State, der die Bedienung erklärt.
