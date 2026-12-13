@@ -29,6 +29,7 @@ export default function Layout() {
 
         <nav aria-label="Hauptnavigation">
           <Link to="/">Startseite</Link>
+          <Link to="/comparison">Vergleich</Link>
           <Link to="/statistics">Statistik</Link>
           <Link to="/contact">Kontaktformular</Link>
         </nav>
