@@ -1,15 +1,7 @@
 import { randomUUID } from "node:crypto";
+import type { ContactMessage, ContactMessageInput } from "../src/lib/messages";
 
-export type ContactMessageInput = {
-  name: string;
-  email: string;
-  message: string;
-};
-
-export type ContactMessage = ContactMessageInput & {
-  id: string;
-  createdAt: string;
-};
+export type { ContactMessage, ContactMessageInput } from "../src/lib/messages";
 
 const messages: ContactMessage[] = [];
 
